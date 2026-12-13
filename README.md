@@ -5,7 +5,7 @@
 hi, i'm **Akbar Setiyawan** — a computer science student at State University of Surabaya<br>
 building projects across **software engineering**, **data & big data**, **machine learning**, **mlops**, and **ai**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-arezyhs--portofolio-111827?style=flat-square&logo=github)](https://github.com/arezyhs/arezyhs-portofolio)
+[![Portfolio](https://img.shields.io/badge/Portfolio-arezyhs--portofolio-111827?style=flat-square&logo=github)](https://arezyhs-portofolio.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-akbar--setiyawan-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/akbar-setiyawan/)
 
 </div>
